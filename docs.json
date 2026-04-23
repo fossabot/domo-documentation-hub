@@ -2207,7 +2207,10 @@
                       "s/article/000005510",
                       {
                         "group": "Credit Consumption",
-                        "pages": ["s/article/000005492", "s/article/000005280"]
+                        "pages": [
+                          "s/article/000005492",
+                          "s/article/000005280"
+                        ]
                       },
                       {
                         "group": "Governance",
@@ -2394,7 +2397,10 @@
                       },
                       {
                         "group": "Publish on the Appstore",
-                        "pages": ["s/article/000005184", "s/article/000005183"]
+                        "pages": [
+                          "s/article/000005184",
+                          "s/article/000005183"
+                        ]
                       },
                       {
                         "group": "Available Apps",
@@ -2801,9 +2807,7 @@
                               },
                               {
                                 "group": "Search",
-                                "pages": [
-                                  "openapi/product/data-accounts.yaml POST /api/search/v1/query"
-                                ]
+                                "pages": ["openapi/product/data-accounts.yaml POST /api/search/v1/query"]
                               }
                             ]
                           },
@@ -2813,9 +2817,7 @@
                               "portal/35115c5c48927-datasets-api",
                               {
                                 "group": "Cards",
-                                "pages": [
-                                  "openapi/product/data-sets.yaml GET /api/content/v1/datasources/{datasetId}/cards"
-                                ]
+                                "pages": ["openapi/product/data-sets.yaml GET /api/content/v1/datasources/{datasetId}/cards"]
                               },
                               {
                                 "group": "Metadata",
@@ -2850,9 +2852,7 @@
                               },
                               {
                                 "group": "Query",
-                                "pages": [
-                                  "openapi/product/data-sets.yaml POST /api/query/v1/execute/{datasetId}"
-                                ]
+                                "pages": ["openapi/product/data-sets.yaml POST /api/query/v1/execute/{datasetId}"]
                               },
                               {
                                 "group": "Schema",
@@ -2874,9 +2874,7 @@
                               },
                               {
                                 "group": "Tags",
-                                "pages": [
-                                  "openapi/product/data-sets.yaml POST /api/data/ui/v3/datasources/{datasetId}/tags"
-                                ]
+                                "pages": ["openapi/product/data-sets.yaml POST /api/data/ui/v3/datasources/{datasetId}/tags"]
                               },
                               {
                                 "group": "Upload",
@@ -2893,6 +2891,45 @@
                             "pages": [
                               "portal/df451bfc35913-return-the-schema-for-a-specified-dataset",
                               "openapi/product/dataschema.yaml GET /api/data/v2/datasources/{DATASET_ID}/schemas/latest"
+                            ]
+                          },
+                          {
+                            "group": "Documents",
+                            "pages": [
+                              {
+                                "group": "Documents",
+                                "pages": [
+                                  "openapi/product/Documents.yaml DELETE /api/files/v1/filesets/{fileSetId}",
+                                  "openapi/product/Documents.yaml DELETE /api/files/v1/filesets/{fileSetId}/files/{fileId}",
+                                  "openapi/product/Documents.yaml DELETE /api/files/v1/filesets/{fileSetId}/path",
+                                  "openapi/product/Documents.yaml GET /api/files/v1/filesets/{fileSetId}",
+                                  "openapi/product/Documents.yaml GET /api/files/v1/filesets/{fileSetId}/files/{fileId}",
+                                  "openapi/product/Documents.yaml GET /api/files/v1/filesets/{fileSetId}/files/{fileId}/content",
+                                  "openapi/product/Documents.yaml GET /api/files/v1/filesets/{fileSetId}/files/{fileId}/download",
+                                  "openapi/product/Documents.yaml GET /api/files/v1/filesets/{fileSetId}/path",
+                                  "openapi/product/Documents.yaml GET /api/files/v1/filesets/{fileSetId}/path/download",
+                                  "openapi/product/Documents.yaml GET /api/files/v1/filesets/{fileSetId}/stats",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/search",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/files",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/files/multipart",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/files/multipart/{fileId}/abort",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/files/multipart/{fileId}/finalize",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/files/multipart/{fileId}/part/{partNumber}",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/files/reindex",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/files/search",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/query"
+                                ]
+                              },
+                              {
+                                "group": "Documents - Access",
+                                "pages": [
+                                  "openapi/product/Documents.yaml GET /api/files/v1/filesets/{fileSetId}/access",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/access",
+                                  "openapi/product/Documents.yaml POST /api/files/v1/filesets/{fileSetId}/ownership"
+                                ]
+                              }
                             ]
                           },
                           {
